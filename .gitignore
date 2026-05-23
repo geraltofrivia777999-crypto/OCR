@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project data — НЕ коммитить (большие/чувствительные)
+240740031132*/
+*.pdf
+*.PDF
+*.zip
+
+# Pipeline output
+erke.db
+erke.db-journal
+erke.db-wal
+erke.db-shm
+output/
+pipeline.log
+*.log
